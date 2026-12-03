@@ -1,8 +1,6 @@
-
 ASSIGNMENT – VII
 
 Objective – C language: Structure and Union
-
 
 _____7.1	Define a structure named “student” to store information of a student (roll, name, marks_in_physics, marks_in_chemistry, marks_in_mathematics). Write a program, which will take as input the roll, name and numbers obtained by several students in different subjects. The program will calculate the total marks obtained by each student and display the list of students in descending order according to the total marks.
 
